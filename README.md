@@ -91,7 +91,7 @@ An AI-based smart crowd and cost prediction system.
 
 ---
 
-💡 Developer Quote
+💡 Quote
 
 "Great things are built one line of code at a time."
 
